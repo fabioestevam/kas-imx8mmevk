@@ -1,0 +1,41 @@
+# Every file needs to contain a header, that provides kas with information
+# about the context of this file.
+header:
+  # The `version` entry in the header describes for which configuration
+  # format version this file was created for. It is used by kas to figure
+  # out if it is compatible with this file. The version is an integer that
+  # is increased on every format change.
+  version: 15
+  # The machine as it is written into the `local.conf` of bitbake.
+
+repos:
+  poky:
+    url: "https://github.com/yoctoproject/poky.git"
+    branch: scarthgap
+    path: oe/poky
+    layers:
+      meta:
+  meta-openembedded:
+    url : "https://github.com/openembedded/meta-openembedded.git"
+    branch: scarthgap
+    path: oe/meta-openembedded
+    layers:
+      meta-oe:
+      meta-networking:
+      meta-python:
+  meta-mainline-common:
+    url: https://source.denx.de/denx/meta-mainline-common.git
+    branch: scarthgap
+    path: oe/meta-mainline-common
+  meta-imx8mmevk-bsp:
+    url: "https://github.com/fabioestevam/meta-imx8mmevk-bsp.git"
+    branch: scarthgap
+    path: oe/meta-imx8mmevk-bsp
+  meta-imx8mmevk-extras:
+    url: "https://github.com/fabioestevam/meta-imx8mmevk-extras.git"
+    branch: scarthgap
+    path: oe/meta-imx8mmevk-extras
+  meta-swupdate:
+    url: "https://github.com/sbabic/meta-swupdate.git"
+    branch: scarthgap
+    path: oe/meta-swupdate
