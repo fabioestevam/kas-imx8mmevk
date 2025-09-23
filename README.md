@@ -31,7 +31,7 @@ $ git clone https://github.com/fabioestevam/kas-imx8mmevk.git -b scarthgap
 Build the image:
 
 ```
-$ cd kas-ix8mmevk/
+$ cd kas-imx8mmevk/
 $ kas build imx8mmevk-image.yml
 ```
 
